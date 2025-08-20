@@ -1,0 +1,72 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0/wasi-wasm",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {},
+    ".NETCoreApp,Version=v9.0/wasi-wasm": {
+      "csharp-testcase/1.0.0": {
+        "dependencies": {
+          "Microsoft.DotNet.ILCompiler.LLVM": "10.0.0-preview.2.25402.1",
+          "Microsoft.NET.ILLink.Tasks": "9.0.7",
+          "runtime.win-x64.Microsoft.DotNet.ILCompiler.LLVM": "10.0.0-preview.2.25402.1"
+        },
+        "runtime": {
+          "csharp-testcase.dll": {}
+        }
+      },
+      "Microsoft.DotNet.ILCompiler.LLVM/10.0.0-preview.2.25402.1": {
+        "dependencies": {
+          "runtime.wasi-wasm.Microsoft.DotNet.ILCompiler.LLVM": "10.0.0-preview.2.25402.1"
+        }
+      },
+      "Microsoft.NET.ILLink.Tasks/9.0.7": {},
+      "runtime.wasi-wasm.Microsoft.DotNet.ILCompiler.LLVM/10.0.0-preview.2.25402.1": {},
+      "runtime.win-x64.Microsoft.DotNet.ILCompiler.LLVM/10.0.0-preview.2.25402.1": {}
+    }
+  },
+  "libraries": {
+    "csharp-testcase/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Microsoft.DotNet.ILCompiler.LLVM/10.0.0-preview.2.25402.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/IpPbroKdekypPwzwlDdctqnsuZpqBGAlh6Q6DZSKO+vtSrCOg6cBVhYr2WzBUQJjdslTbUAWJIWEBQ1K/Rgcw==",
+      "path": "microsoft.dotnet.ilcompiler.llvm/10.0.0-preview.2.25402.1",
+      "hashPath": "microsoft.dotnet.ilcompiler.llvm.10.0.0-preview.2.25402.1.nupkg.sha512"
+    },
+    "Microsoft.NET.ILLink.Tasks/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SZ1brSGoLnhLbE8QUZrtN6YwzN2gDT1wbx9qDBEfFFJcstiDTjJ6ygNuTPBV/K7SjGfx2YNbcJi5+ygbPOZpDg==",
+      "path": "microsoft.net.illink.tasks/9.0.7",
+      "hashPath": "microsoft.net.illink.tasks.9.0.7.nupkg.sha512"
+    },
+    "runtime.wasi-wasm.Microsoft.DotNet.ILCompiler.LLVM/10.0.0-preview.2.25402.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-a65TzYloMR9J4Sv+nJohQyzfPAeOio+BYeU6hfrKdYOsjt102jDRYQ1C+Tcbe6l8hayq8NDAIXTUz3qwLzGVpA==",
+      "path": "runtime.wasi-wasm.microsoft.dotnet.ilcompiler.llvm/10.0.0-preview.2.25402.1",
+      "hashPath": "runtime.wasi-wasm.microsoft.dotnet.ilcompiler.llvm.10.0.0-preview.2.25402.1.nupkg.sha512"
+    },
+    "runtime.win-x64.Microsoft.DotNet.ILCompiler.LLVM/10.0.0-preview.2.25402.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KU/3rt/8Kl+nOWsss8Eh63WRm13RuEynFs7bnZ2/oJIBRCHWZA5eN4NeueHqOdh/KqKMOw/5v0ORBWmdpvjoig==",
+      "path": "runtime.win-x64.microsoft.dotnet.ilcompiler.llvm/10.0.0-preview.2.25402.1",
+      "hashPath": "runtime.win-x64.microsoft.dotnet.ilcompiler.llvm.10.0.0-preview.2.25402.1.nupkg.sha512"
+    }
+  },
+  "runtimes": {
+    "wasi-wasm": [
+      "wasi",
+      "any",
+      "base"
+    ]
+  }
+}

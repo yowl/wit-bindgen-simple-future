@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+        <PropertyGroup>
+            <TargetFramework>net9.0</TargetFramework>
+            <LangVersion>preview</LangVersion>
+            <RootNamespace>csharp-testcase</RootNamespace>
+            <ImplicitUsings>enable</ImplicitUsings>
+            <Nullable>enable</Nullable>
+            <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+            <!-- treat these are errors so they are caught during code generation tests -->
+            <WarningsAsErrors>CS0105</WarningsAsErrors>
+            <OutputType>Exe</OutputType>
+        </PropertyGroup>
+
+        <PropertyGroup>
+            <PublishTrimmed>true</PublishTrimmed>
+            <AssemblyName>csharp-testcase</AssemblyName>
+        </PropertyGroup>
+
+        <ItemGroup>
+            <RdXmlFile Include="rd.xml" />
+        </ItemGroup>
+
+        <ItemGroup>
+            <CustomLinkerArg Include="-Wl,--component-type,RunnerWorld_component_type.wit" />
+        </ItemGroup>
+        
+        <ItemGroup>
+            <PackageReference Include="Microsoft.DotNet.ILCompiler.LLVM" Version="10.0.0-*" />
+            <PackageReference Include="runtime.win-x64.Microsoft.DotNet.ILCompiler.LLVM" Version="10.0.0-*" />
+        </ItemGroup>
+</Project>
